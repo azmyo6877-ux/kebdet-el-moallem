@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كبدة المعلم | أبو حمص — شارع بلال أمام كشري الحسيني</title>
+  <meta name="description" content="كبدة المعلم في أبو حمص — شارع بلال أمام كشري الحسيني. كبدة وسجق وكلاوي طازة على الطاسة، سندوتشات فينو وبلدي، وبيع بالكيلو والوزن للبيوت والعزومات." />
+  <meta property="og:title" content="كبدة المعلم | أبو حمص" />
+  <meta property="og:description" content="كبدة • سجق • كلاوي — سندوتشات وبيع بالكيلو. شارع بلال، أمام كشري الحسيني، أبو حمص." />
+  <meta property="og:image" content="assets/hero-kebda.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#14100D" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318120E'/%3E%3Cpath d='M32 10L54 32L32 54L10 32Z' fill='none' stroke='%23D99B4E' stroke-width='3'/%3E%3Cpath d='M32 20c5 6 9 10 9 16a9 9 0 1 1-18 0c0-6 4-10 9-16z' fill='%23C84B24'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="كبدة المعلم - الرئيسية">
+        <svg class="brand-mark" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+          <rect x="2" y="2" width="44" height="44" rx="12" fill="rgba(217,155,78,0.12)" stroke="rgba(217,155,78,0.45)" stroke-width="1.5" />
+          <path d="M24 10L38 24L24 38L10 24Z" fill="none" stroke="#D99B4E" stroke-width="1.6" />
+          <path d="M24 16c3.8 4.4 6.5 7.5 6.5 11.2a6.5 6.5 0 1 1-13 0c0-3.7 2.7-6.8 6.5-11.2z" fill="#C84B24" />
+          <path d="M24 22.5c1.8 2 3 3.5 3 5.2a3 3 0 1 1-6 0c0-1.7 1.2-3.2 3-5.2z" fill="#F2C078" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">كبدة المعلم</span>
+          <span class="brand-sub">أبو حمص • شارع بلال</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
+        <a href="#menu">المنيو</a>
+        <a href="#kilo">بيع بالكيلو</a>
+        <a href="#about">حكاية الطاسة</a>
+        <a href="#location">العنوان</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-trigger" id="cartTrigger" aria-label="فتح سلة الطلبات">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">طلبك</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="قائمة الجوال">
+    <div class="mobile-drawer-head">
+      <span class="brand-name">كبدة المعلم</span>
+      <button type="button" class="icon-close" id="mobileNavClose" aria-label="إغلاق القائمة">✕</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#menu">المنيو</a>
+      <a href="#kilo">بيع بالكيلو</a>
+      <a href="#about">حكاية الطاسة</a>
+      <a href="#location">العنوان والاتجاهات</a>
+    </nav>
+    <div class="mobile-drawer-foot">
+      <p>أبو حمص — شارع بلال</p>
+      <p class="muted">أمام كشري الحسيني مباشرةً</p>
+    </div>
+  </aside>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/hero-kebda.jpg" alt="طاسة كبدة المعلم الساخنة بالفلفل الأخضر والثوم والكمون" class="hero-img" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">أبو حمص • شارع بلال أمام كشري الحسيني</p>
+          <h1>طاسة المعلم على أصولها<br />كبدة وسجق وكلاوي</h1>
+          <p class="hero-desc">
+            شغل بلدي نضيف بيتعمل قدامك على نار عالية أول بأول — سواء عايز سندوتش سخن على الماشي في فينو أو بلدي، أو هتطلب بالكيلو لبيتك وللمّة العيلة.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn-primary">تصفح المنيو وجهّز طلبك</a>
+            <a href="#location" class="btn btn-secondary">فين مكاننا بالظبط؟</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-meta-strip">
+        <div class="container meta-strip-grid">
+          <div class="meta-item">
+            <span class="meta-label">الأصناف</span>
+            <span class="meta-value">كبدة • سجق • كلاوي</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">طريقة البيع</span>
+            <span class="meta-value">سندوتشات &amp; بيع بالكيلو</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">العلامة المميزة</span>
+            <span class="meta-value">شارع بلال — أمام كشري الحسيني</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">قائمة الطعام</p>
+            <h2>من الطاسة ليك على طول</h2>
+          </div>
+          <p class="section-note">
+            اختار نوع العيش أو الوزن ودرجة الشطة، وضيفهم لسلة طلبك عشان تجهز رسالة طلب منظمة في ثواني.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="تصفية المنيو">
+          <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="all">الكل</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="sandwiches">سندوتشات</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="kilo">بيع بالكيلو</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="mix">ميكس وصواني</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+        <div class="addons-strip reveal">
+          <div class="addons-copy">
+            <h3>تحبيشة المعلم جنب الأكل</h3>
+            <p>اختار اللي يعجبك يتضاف مع طلبك من جوه السلة أو مباشرة من هنا:</p>
+          </div>
+          <div class="addons-list" id="addonsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section kilo-section" id="kilo">
+      <div class="container kilo-layout">
+        <div class="kilo-visual reveal">
+          <img src="assets/mixed-kilo.jpg" alt="صينية ميكس كبدة وسجق وكلاوي بالكيلو مع طحينة ومخلل وعيش بلدي" loading="lazy" />
+          <div class="kilo-caption">
+            <span>ربع كيلو • نص كيلو • كيلو كامل</span>
+          </div>
+        </div>
+
+        <div class="kilo-copy reveal">
+          <p class="section-kicker">البيع بالكيلو والوزن</p>
+          <h2>للمّة العيلة؟ خدها بالوزن وأنت مطمّن</h2>
+          <p class="kilo-desc">
+            في كبدة المعلم مش بس سندوتشات. بنوزنلك الكبدة والسجق والكلاوي حسب طلبك — سواء ربع كيلو على قدك، نص كيلو، أو كيلو مشكل للغداء والعزومات — متسوية سخن وبتتبيلة مظبوطة وجاهزة مع الطحينة والليمون والطرشي.
+          </p>
+
+          <div class="weight-rows">
+            <div class="weight-row">
+              <strong>ربع كيلو</strong>
+              <span>مثالي لشخص أو وجبة سريعة مشبعة</span>
+            </div>
+            <div class="weight-row">
+              <strong>نص كيلو</strong>
+              <span>يكفي فردين لثلاثة مع عيش بلدي وطحينة</span>
+            </div>
+            <div class="weight-row">
+              <strong>كيلو كامل أو ميكس</strong>
+              <span>مظبوط للعزومات ولمّة البيت — تقدر تشكّل كبدة وسجق وكلاوي</span>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-primary" id="jumpToKiloBtn">اطلب بالكيلو دلوقتي</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">ليه كبدة المعلم</p>
+            <h2>حاجتنا تتكلم عن نفسها</h2>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar reveal">
+            <span class="pillar-num">٠١</span>
+            <h3>شغل طازة على الطاسة</h3>
+            <p>مفيش حاجة مركونة أو متسخنة مرتين. طلبك بيتشوّح قدامك على نار حامية عشان يطلع سخن وطري ومحتفظ بنكهته.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar-num">٠٢</span>
+            <h3>تتبيلة المعلم المظبوطة</h3>
+            <p>ثوم وفلفل وكمون وتوابلنا الخاصة بمقدار موزون يخلي ريحة الطاسة تجيبك من أول شارع بلال، وبالحرارة اللي تحبها.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar-num">٠٣</span>
+            <h3>سندوتشات أو بالكيلو</h3>
+            <p>نفس الجودة والطعم سواء طلبت سندوتش فينو أو بلدي على السريع، أو أخدت كبدة وسجق وكلاوي بالكيلو للمنزل.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section location-section" id="location">
+      <div class="container location-layout">
+        <div class="location-info reveal">
+          <p class="section-kicker">تشرفونا في المحل</p>
+          <h2>عنواننا في أبو حمص</h2>
+          <p class="location-lead">
+            مكاننا سهل ومايتوهش وسط أبو حمص — في شارع بلال، قدام كشري الحسيني مباشرةً.
+          </p>
+
+          <dl class="address-list">
+            <div>
+              <dt>المدينة</dt>
+              <dd>أبو حمص — محافظة البحيرة</dd>
+            </div>
+            <div>
+              <dt>الشارع</dt>
+              <dd>شارع بلال</dd>
+            </div>
+            <div>
+              <dt>أمام</dt>
+              <dd>كشري الحسيني مباشرةً</dd>
+            </div>
+            <div id="hoursRow">
+              <dt>التواصل والطلب</dt>
+              <dd id="contactSummary">استلام مباشر من المحل — جهّز طلبك من المنيو وانسخه بسهولة</dd>
+            </div>
+          </dl>
+
+          <div class="location-actions">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9+%D8%A8%D9%84%D8%A7%D9%84+%D8%A3%D9%85%D8%A7%D9%85+%D9%83%D8%B4%D8%B1%D9%8A+%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86%D9%8A+%D8%A3%D8%A8%D9%88+%D8%AD%D9%85%D8%B5+%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              افتح على خرائط جوجل
+            </a>
+            <button type="button" class="btn btn-secondary" id="copyAddressBtn">نسخ العنوان</button>
+          </div>
+        </div>
+
+        <div class="landmark-card reveal" aria-label="وصف مبسط لموقع كبدة المعلم أمام كشري الحسيني">
+          <div class="landmark-header">
+            <span>دليل الوصول السريع</span>
+            <span class="landmark-city">أبو حمص</span>
+          </div>
+          <svg class="landmark-map" viewBox="0 0 420 260" role="img" aria-label="مخطط توضيحي يوضح شارع بلال وكبدة المعلم مقابل كشري الحسيني">
+            <rect width="420" height="260" rx="14" fill="#16120F" />
+            <path d="M0 105 H420 V155 H0 Z" fill="#26201B" />
+            <line x1="16" y1="130" x2="404" y2="130" stroke="#D99B4E" stroke-width="2" stroke-dasharray="14 12" opacity="0.45" />
+            <rect x="118" y="114" width="184" height="32" rx="16" fill="#26201B" />
+            <text x="210" y="135" fill="#E3D5C3" font-family="Cairo, Tajawal, sans-serif" font-size="14" font-weight="700" text-anchor="middle">شارع بلال — أبو حمص</text>
+
+            <rect x="92" y="24" width="236" height="62" rx="12" fill="#231D18" stroke="rgba(217,155,78,0.28)" stroke-width="1.5" />
+            <text x="210" y="51" fill="#A99A88" font-family="Cairo, Tajawal, sans-serif" font-size="12" text-anchor="middle">أمام المحل مباشرةً</text>
+            <text x="210" y="72" fill="#F2EAE0" font-family="Cairo, Tajawal, sans-serif" font-size="16" font-weight="700" text-anchor="middle">كشري الحسيني</text>
+
+            <line x1="210" y1="88" x2="210" y2="170" stroke="#D99B4E" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.55" />
+
+            <rect x="74" y="172" width="272" height="68" rx="12" fill="#2C1A12" stroke="#D99B4E" stroke-width="2" />
+            <circle cx="318" cy="206" r="16" fill="#C84B24" />
+            <path d="M318 197c2.8 3.2 4.8 5.4 4.8 8.2a4.8 4.8 0 1 1-9.6 0c0-2.8 2-5 4.8-8.2z" fill="#F7E4C4" />
+            <text x="195" y="201" fill="#D99B4E" font-family="Cairo, Tajawal, sans-serif" font-size="12" font-weight="600" text-anchor="middle">أنت هنا — وجبتك جاهزة</text>
+            <text x="195" y="224" fill="#FFF7ED" font-family="Cairo, Tajawal, sans-serif" font-size="19" font-weight="800" text-anchor="middle">كبدة المعلم</text>
+          </svg>
+          <p class="landmark-note">مخطط إرشادي مبسّط لشارع بلال؛ لمسار GPS الفعلي استخدم زر خرائط جوجل.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">كبدة المعلم</span>
+        <p>أبو حمص — شارع بلال، أمام كشري الحسيني مباشرةً</p>
+      </div>
+      <div class="footer-links">
+        <a href="#menu">المنيو</a>
+        <a href="#kilo">بيع بالكيلو</a>
+        <a href="#about">عن المحل</a>
+        <a href="#location">العنوان</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear"></span> كبدة المعلم — أبو حمص. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="sticky-cart-bar" id="stickyCartBar" hidden aria-label="عرض سلة الطلبات">
+    <span class="sticky-bar-right">
+      <strong id="stickyCartCount">0</strong>
+      <span>صنف في طلبك</span>
+    </span>
+    <span class="sticky-bar-left">مراجعة الطلب ←</span>
+  </button>
+
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة الطلبات" aria-hidden="true">
+    <div class="cart-drawer-head">
+      <div>
+        <h2>سلة طلبك</h2>
+        <p class="muted" id="cartSubtitle">كبدة المعلم — أبو حمص</p>
+      </div>
+      <button type="button" class="icon-close" id="cartClose" aria-label="إغلاق السلة">✕</button>
+    </div>
+
+    <div class="cart-body" id="cartBody"></div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="order-mode-group">
+        <span class="order-field-label">طريقة الاستلام</span>
+        <div class="segment-row" role="radiogroup" aria-label="طريقة الاستلام">
+          <button type="button" class="segment-btn active" data-order-mode="استلام من المحل">استلام من المحل</button>
+          <button type="button" class="segment-btn" data-order-mode="أكل في المكان">أكل في المكان</button>
+        </div>
+      </div>
+
+      <label class="order-notes-wrap" for="orderNotes">
+        <span class="order-field-label">ملاحظات إضافية (اختياري)</span>
+        <textarea id="orderNotes" rows="2" placeholder="مثلاً: كتر طحينة، بدون فلفل، وقت الاستلام..."></textarea>
+      </label>
+
+      <div class="cart-total-row" id="cartTotalRow"></div>
+
+      <div class="cart-actions">
+        <button type="button" class="btn btn-primary btn-block" id="whatsappOrderBtn">إرسال الطلب عبر واتساب</button>
+        <button type="button" class="btn btn-secondary btn-block" id="copyOrderBtn">نسخ رسالة الطلب</button>
+        <button type="button" class="text-danger-btn" id="clearCartBtn">تفريغ السلة</button>
+      </div>
+      <p class="cart-hint" id="cartHint"></p>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
