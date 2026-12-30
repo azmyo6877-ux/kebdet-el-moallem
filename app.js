@@ -8,11 +8,24 @@ const RESTAURANT_CONFIG = {
   name: "كبدة المعلم",
   city: "أبو حمص — البحيرة",
   address: "شارع بلال — أمام كشري الحسيني مباشرةً",
-  whatsappNumber: "",
+  phoneDisplay: "01031350492",
+  whatsappNumber: "201031350492",
   workingHours: ""
 };
 
 const MENU_ITEMS = [
+  {
+    id: "offer-3-50",
+    category: "offers",
+    tag: "عرض خاص",
+    name: "عرض 3 سندوتشات بـ 50 جنيه",
+    description: "اختار 3 سندوتشات على ذوقك (كبدة أو سجق أو كلاوي أو مشكل) متسويين طازة على الطاسة.",
+    image: "assets/kebda-sandwich.jpg",
+    price: 50,
+    optionLabel: "النوع",
+    options: ["مشكل", "كبدة", "سجق", "كلاوي"],
+    spiceOptions: ["بارد", "وسط", "مشطشط"]
+  },
   {
     id: "kebda-sandwich",
     category: "sandwiches",
@@ -463,6 +476,11 @@ function setupEvents() {
     if (btn) addAddonToCart(btn.dataset.addAddon);
   });
 
+  document.getElementById("quickOfferBtn")?.addEventListener("click", () => {
+    addItemToCart("offer-3-50");
+    setCartOpen(true);
+  });
+
   document.getElementById("jumpToKiloBtn")?.addEventListener("click", () => {
     const kiloTab = document.querySelector('.filter-tab[data-filter="kilo"]');
     kiloTab?.click();
@@ -577,14 +595,15 @@ function applyConfig() {
 
   const contactSummary = document.getElementById("contactSummary");
   if (contactSummary) {
+    const phone = RESTAURANT_CONFIG.phoneDisplay || RESTAURANT_CONFIG.whatsappNumber.replace(/\D/g, "");
     const parts = [];
     if (RESTAURANT_CONFIG.workingHours) parts.push(RESTAURANT_CONFIG.workingHours);
-    if (RESTAURANT_CONFIG.whatsappNumber) {
-      parts.push(`واتساب: +${RESTAURANT_CONFIG.whatsappNumber.replace(/\D/g, "")}`);
+    if (phone) {
+      parts.push(`<a href="tel:${phone}" class="inline-phone" dir="ltr">${phone}</a> — استلام مباشر وطلبات واتساب`);
     } else {
       parts.push("استلام مباشر من المحل — جهّز طلبك من المنيو وانسخه بسهولة");
     }
-    contactSummary.textContent = parts.join(" • ");
+    contactSummary.innerHTML = parts.join(" • ");
   }
 }
 
